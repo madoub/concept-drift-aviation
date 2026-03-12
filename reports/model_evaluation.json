@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "model": "xgboost",
+      "val_mae": 4.575990829885845,
+      "val_rmse": 8.820960491170169,
+      "val_r2": 0.6941271121628391,
+      "test_mae": 4.575990829885845,
+      "test_rmse": 8.820960491170169,
+      "test_r2": 0.6941271121628391
+    }
+  ],
+  "summary": {
+    "total_models": 1,
+    "best_model": "xgboost"
+  }
+}

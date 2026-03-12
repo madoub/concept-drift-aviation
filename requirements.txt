@@ -1,0 +1,15 @@
+joblib
+lightgbm
+matplotlib
+mlflow
+numpy
+optuna
+pandas
+pydantic
+PyYAML
+scikit-learn
+seaborn
+xgboost
+ipykernel
+pytest
+shap
